@@ -1,0 +1,13 @@
+flowchart TD
+    A([START]) --> B[Researcher Node]
+    B --> C[Writer Node]
+    C --> D[Reviewer Node]
+    D --> E([END])
+
+    B:::research
+    C:::writer
+    D:::review
+
+    classDef research fill:#DCEBFF,stroke:#4A80C4,color:#1D3557
+    classDef writer fill:#DDF3E4,stroke:#4A9460,color:#245135
+    classDef review fill:#FFF0D5,stroke:#C99A43,color:#6B4D16
